@@ -1,0 +1,4026 @@
+[
+ {
+  "slr": "SLR1",
+  "id": "pinto9999a",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "tomaz2017a",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "vasconcellos2017a",
+  "openalex_id": "W2521564362",
+  "match": "exact",
+  "match_p": 0.98,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "basili2014a",
+  "openalex_id": "W2483002598",
+  "match": "exact",
+  "match_p": 0.98,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "valenciennes2013a",
+  "openalex_id": "W2402001905",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "mandic2012a",
+  "openalex_id": "W2233305313",
+  "match": "exact",
+  "match_p": 0.99,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "armbrust2010b",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "sanchez2018a",
+  "openalex_id": "W2782593415",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "cerdeiral2017a",
+  "openalex_id": "W2617076294",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "dashkov2017a",
+  "openalex_id": "W2725038304",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "erukulapati2017a",
+  "openalex_id": "W3010755697",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "fagerholm2017a",
+  "openalex_id": "W2308158103",
+  "match": "exact",
+  "match_p": 0.98,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "mandić2017a",
+  "openalex_id": "W2605875864",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "mughal2017a",
+  "openalex_id": "W2736179897",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "pérez2017a",
+  "openalex_id": "W2606083324",
+  "match": "exact",
+  "match_p": 0.99,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "sanchez2017a",
+  "openalex_id": "W2752349284",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "trinkenreich2017a",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "trinkenreich2017b",
+  "openalex_id": "W2771328569",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "watanabe2017a",
+  "openalex_id": "W2728826656",
+  "match": "exact",
+  "match_p": 0.93,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "zapata2017a",
+  "openalex_id": "W2743770035",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "ahmad2016a",
+  "openalex_id": "W2561989049",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "aoki2016a",
+  "openalex_id": "W2294309816",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "arnold2016a",
+  "openalex_id": "W2592565509",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "aversano2016a",
+  "openalex_id": "W2245153722",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "cervantes2016a",
+  "openalex_id": "W2477543649",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "chagas2016a",
+  "openalex_id": "W3201657466",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "jaramillo2016a",
+  "openalex_id": "W2469820338",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "kobori2016a",
+  "openalex_id": "W2508714495",
+  "match": "likely",
+  "match_p": 0.88,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "kruger2016a",
+  "openalex_id": "W2571572403",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "lópez2016a",
+  "openalex_id": "W2548988477",
+  "match": "uncertain",
+  "match_p": 0.59,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "machado2016a",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "muñoz2016a",
+  "openalex_id": "W2507330366",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "papa2016a",
+  "openalex_id": "W2340569518",
+  "match": "exact",
+  "match_p": 0.99,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "robles2016a",
+  "openalex_id": "W2901596299",
+  "match": "exact",
+  "match_p": 0.99,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "tahir2016a",
+  "openalex_id": "W2291326419",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "zawedde2016a",
+  "openalex_id": "W2794950900",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "hyvönen2015a",
+  "openalex_id": "W2274101883",
+  "match": "likely",
+  "match_p": 0.88,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "oConnor2015a",
+  "openalex_id": "W1991631033",
+  "match": "doi",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "papa2015a",
+  "openalex_id": "W841191110",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "petersen2015a",
+  "openalex_id": "W2140454655",
+  "match": "doi",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "ramos2015a",
+  "openalex_id": "W3168157532",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "trinkenreich2015a",
+  "openalex_id": "W2233267014",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "álvarez2015a",
+  "openalex_id": "W2181480444",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "basili2014b",
+  "openalex_id": "W431669667",
+  "match": "exact",
+  "match_p": 0.98,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "basili2014c",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "becker2014a",
+  "openalex_id": "W1575004244",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "cedergren2014a",
+  "openalex_id": "W1992844500",
+  "match": "exact",
+  "match_p": 0.97,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "cocozza2014a",
+  "openalex_id": "W86266692",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "fagerholm2014a",
+  "openalex_id": "W2030292044",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "ferreira2014a",
+  "openalex_id": "W2519988061",
+  "match": "likely",
+  "match_p": 0.89,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "janes2014a",
+  "openalex_id": "W643135279",
+  "match": "exact",
+  "match_p": 0.97,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "kobori2014a",
+  "openalex_id": "W200291491",
+  "match": "likely",
+  "match_p": 0.81,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "kobori2014b",
+  "openalex_id": "W2119978007",
+  "match": "likely",
+  "match_p": 0.88,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "kowalczyk2014a",
+  "openalex_id": "W2405215816",
+  "match": "exact",
+  "match_p": 0.99,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "lepmets2014a",
+  "openalex_id": "W2057764095",
+  "match": "doi",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "mitre2014a",
+  "openalex_id": "W1496487623",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "mitrehernández2014a",
+  "openalex_id": "W1977097037",
+  "match": "doi",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "paternoster2014a",
+  "openalex_id": "W2036625200",
+  "match": "doi",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "petersen2014a",
+  "openalex_id": "W2059149317",
+  "match": "exact",
+  "match_p": 0.99,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "roditi2014a",
+  "openalex_id": "W30366907",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "trendowicz2014a",
+  "openalex_id": "W2483002598",
+  "match": "exact",
+  "match_p": 0.99,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "unterkalmsteiner2014a",
+  "openalex_id": "W2095727411",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "ardila2013a",
+  "openalex_id": "W620091378",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "ardila2013b",
+  "openalex_id": "W1570514942",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "basili2013a",
+  "openalex_id": "W192104684",
+  "match": "exact",
+  "match_p": 0.95,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "brenda2013a",
+  "openalex_id": "W2151432239",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "ellis2013a",
+  "openalex_id": "W1549061669",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "gencel2013a",
+  "openalex_id": "W1965923758",
+  "match": "doi",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "guinea2013a",
+  "openalex_id": "W1583667806",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "kowalczyk2013a",
+  "openalex_id": "W1765874024",
+  "match": "exact",
+  "match_p": 0.99,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "münch2013a",
+  "openalex_id": "W2099207179",
+  "match": "exact",
+  "match_p": 0.99,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "münch2013c",
+  "openalex_id": "W2048654803",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "stallinger2013a",
+  "openalex_id": "W2240971518",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "asghari2012a",
+  "openalex_id": "W1182979870",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "becker2012a",
+  "openalex_id": "W2027657905",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "bekkers2012a",
+  "openalex_id": "W1485992390",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "cervantes2012a",
+  "openalex_id": "W1607174345",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "clarke2012b",
+  "openalex_id": "W1972888971",
+  "match": "exact",
+  "match_p": 0.99,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "ellis2012a",
+  "openalex_id": "W1571018340",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "heidrich2012a",
+  "openalex_id": "W109871042",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "lepmets2012a",
+  "openalex_id": "W2121851763",
+  "match": "doi",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "lópez2012a",
+  "openalex_id": "W1981813673",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "monden2012a",
+  "openalex_id": "W2090656369",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "müller2012a",
+  "openalex_id": "W190092481",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "münch2012b",
+  "openalex_id": "W4245979715",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "papa2012a",
+  "openalex_id": "W2108834199",
+  "match": "doi",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "papa2012b",
+  "openalex_id": "W2401878191",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "rensburg2012a",
+  "openalex_id": "W159517785",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "unch2012a",
+  "openalex_id": "W2250647866",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "unterkalmsteiner2012a",
+  "openalex_id": "W2022683857",
+  "match": "doi",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "barreto2011a",
+  "openalex_id": "W3184889383",
+  "match": "exact",
+  "match_p": 0.94,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "birkhölzer2011a",
+  "openalex_id": "W2052343672",
+  "match": "doi",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "dettmer2011a",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "esfahani2011a",
+  "openalex_id": "W1964944252",
+  "match": "doi",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "hailey2011a",
+  "openalex_id": "W2500248104",
+  "match": "doi",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "kaneko2011a",
+  "openalex_id": "W2339643231",
+  "match": "doi",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "olsina2011b",
+  "openalex_id": "W2546399827",
+  "match": "exact",
+  "match_p": 0.97,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "plösch2011a",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "staron2011a",
+  "openalex_id": "W2102884590",
+  "match": "doi",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "trendowicz2011a",
+  "openalex_id": "W2151656888",
+  "match": "doi",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "armbrust2010a",
+  "openalex_id": "W1588397735",
+  "match": "doi",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "barreto2010a",
+  "openalex_id": "W2118283520",
+  "match": "doi",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "basili2010a",
+  "openalex_id": "W2017447359",
+  "match": "doi",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "cmmi2010a",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "dounos2010a",
+  "openalex_id": "W1971363103",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "esfahani2010a",
+  "openalex_id": "W1548465546",
+  "match": "doi",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "guzmán2010a",
+  "openalex_id": "W2019855804",
+  "match": "doi",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "hernández2010a",
+  "openalex_id": "W92512349",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "kowalczyk2010a",
+  "openalex_id": "W2405215816",
+  "match": "exact",
+  "match_p": 0.95,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "mandić2010a",
+  "openalex_id": "W2037119937",
+  "match": "doi",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "mandić2010b",
+  "openalex_id": "W2095510033",
+  "match": "doi",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "mandić2010c",
+  "openalex_id": "W1926241367",
+  "match": "doi",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "mandić2010d",
+  "openalex_id": "W1885400114",
+  "match": "doi",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "mandić2010f",
+  "openalex_id": "W2095510033",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "mandić2010g",
+  "openalex_id": "W1584835843",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "mcloughlin2010a",
+  "openalex_id": "W1875629585",
+  "match": "doi",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "mcloughlin2010b",
+  "openalex_id": "W1538920264",
+  "match": "doi",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "rodríguez2010a",
+  "openalex_id": "W1186044724",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "sarcia2010a",
+  "openalex_id": "W1967425969",
+  "match": "doi",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "shah2010a",
+  "openalex_id": "W2257417250",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "sun2010a",
+  "openalex_id": "W2061986363",
+  "match": "doi",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "unterkalmsteiner2010a",
+  "openalex_id": "W2546159005",
+  "match": "likely",
+  "match_p": 0.8,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "ye2010a",
+  "openalex_id": "W2058859769",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "albuquerque2009a",
+  "openalex_id": "W1525201938",
+  "match": "doi",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "barreto2009a",
+  "openalex_id": "W3184834358",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "basili2009a",
+  "openalex_id": "W1587436021",
+  "match": "exact",
+  "match_p": 0.9,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "cheng2009a",
+  "openalex_id": "W1013435982",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "mishra2009a",
+  "openalex_id": "W2070985307",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "münch2009a",
+  "openalex_id": "W1551430460",
+  "match": "doi",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "trienekens2009a",
+  "openalex_id": "W1985183322",
+  "match": "doi",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "barcellos2008b",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "becker2008a",
+  "openalex_id": "W50043447",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "becker2008b",
+  "openalex_id": "W2060750591",
+  "match": "doi",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "coleman2008a",
+  "openalex_id": "W1977543826",
+  "match": "doi",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "damiani2008a",
+  "openalex_id": "W1569391099",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "gorschek2008a",
+  "openalex_id": "W2044502880",
+  "match": "doi",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "harjumaa2008a",
+  "openalex_id": "W1585246490",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "landaeta2008a",
+  "openalex_id": "W1544130557",
+  "match": "exact",
+  "match_p": 0.99,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "madachy2008a",
+  "openalex_id": "W1523831431",
+  "match": "doi",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "martins2008a",
+  "openalex_id": "W1502346837",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "mishra2008a",
+  "openalex_id": "W1496500983",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "staples2008a",
+  "openalex_id": "W2081172579",
+  "match": "doi",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "basili2007a",
+  "openalex_id": "W1490646913",
+  "match": "likely",
+  "match_p": 0.82,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "basili2007b",
+  "openalex_id": "W2159143689",
+  "match": "doi",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "basili2007c",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "cobit2007a",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "kathuria2007a",
+  "openalex_id": "W1988557350",
+  "match": "doi",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "martins2007b",
+  "openalex_id": "W2123520997",
+  "match": "likely",
+  "match_p": 0.87,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "mcloone2007a",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "montoni2007a",
+  "openalex_id": "W2147092203",
+  "match": "doi",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "pan2007a",
+  "openalex_id": "W2163573615",
+  "match": "doi",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "salo2007a",
+  "openalex_id": "W2055440495",
+  "match": "doi",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "savioja2007a",
+  "openalex_id": "W4236052219",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "snowden2007a",
+  "openalex_id": "W2193306100",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "taipale2007a",
+  "openalex_id": "W2224333338",
+  "match": "exact",
+  "match_p": 0.99,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "wilkie2007a",
+  "openalex_id": "W4246549923",
+  "match": "doi",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "cmmi2006a",
+  "openalex_id": "W205108592",
+  "match": "exact",
+  "match_p": 0.99,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "denger2006a",
+  "openalex_id": "W2139502386",
+  "match": "exact",
+  "match_p": 0.99,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "liu2006a",
+  "openalex_id": "W2105423040",
+  "match": "doi",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "schweikhard2006a",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "wong2006a",
+  "openalex_id": "W2267682806",
+  "match": "exact",
+  "match_p": 0.96,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "dyba2005a",
+  "openalex_id": "W2107213026",
+  "match": "doi",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "karlström2005a",
+  "openalex_id": "W1970389054",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "liu2005a",
+  "openalex_id": "W4256739429",
+  "match": "uncertain",
+  "match_p": 0.58,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "salo2005a",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "salo2005b",
+  "openalex_id": "W1567292085",
+  "match": "doi",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "trienekens2005a",
+  "openalex_id": "W2101304695",
+  "match": "doi",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "vegas2005a",
+  "openalex_id": "W1997138714",
+  "match": "doi",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "wang2005a",
+  "openalex_id": "W1568260479",
+  "match": "doi",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "zaijun2005a",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "accenture2004a",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "card2004a",
+  "openalex_id": "W2170767605",
+  "match": "exact",
+  "match_p": 0.98,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "cater2004b",
+  "openalex_id": "W98967895",
+  "match": "exact",
+  "match_p": 0.99,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "erdogmus2004a",
+  "openalex_id": "W159599812",
+  "match": "doi",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "goethert2004a",
+  "openalex_id": "W2152040755",
+  "match": "likely",
+  "match_p": 0.88,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "gorschek2004a",
+  "openalex_id": "W2128509098",
+  "match": "doi",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "hjalmarsson2004a",
+  "openalex_id": "W83228845",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "hjalmarsson2004b",
+  "openalex_id": "W83228845",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "hyde2004a",
+  "openalex_id": "W2033526640",
+  "match": "doi",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "isoiec2004a",
+  "openalex_id": "W4229711831",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "jedlitschka2004a",
+  "openalex_id": "W1827214092",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "komi2004a",
+  "openalex_id": "W2252966603",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "solingen2004a",
+  "openalex_id": "W2134271719",
+  "match": "doi",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "trienekens2004a",
+  "openalex_id": "W1514613992",
+  "match": "exact",
+  "match_p": 0.99,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "biffl2003a",
+  "openalex_id": "W2283702455",
+  "match": "exact",
+  "match_p": 0.97,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "boehm2003a",
+  "openalex_id": "W2080218133",
+  "match": "doi",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "boehm2003b",
+  "openalex_id": "W2088383138",
+  "match": "exact",
+  "match_p": 0.92,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "card2003b",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "chrissis2003a",
+  "openalex_id": "W1593984301",
+  "match": "exact",
+  "match_p": 0.93,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "dawson2003a",
+  "openalex_id": "W47262920",
+  "match": "doi",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "fitzgerald2003a",
+  "openalex_id": "W2072118907",
+  "match": "doi",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "frank2003a",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "goldenson2003a",
+  "openalex_id": "W316434442",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "isoiec2003b",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "isoiec2003c",
+  "openalex_id": "W4237483393",
+  "match": "likely",
+  "match_p": 0.75,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "kurtz2003a",
+  "openalex_id": "W2106422035",
+  "match": "doi",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "murugappan2003a",
+  "openalex_id": "W1965772699",
+  "match": "doi",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "neiger2003a",
+  "openalex_id": "W1533934691",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "niazi2003a",
+  "openalex_id": "W2121885615",
+  "match": "doi",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "schmid2003a",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "usddusa2003a",
+  "openalex_id": "W2276717732",
+  "match": "uncertain",
+  "match_p": 0.51,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "venzin2003a",
+  "openalex_id": "W1538792146",
+  "match": "likely",
+  "match_p": 0.78,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "conradi2002a",
+  "openalex_id": "W2056650879",
+  "match": "doi",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "donkin2002a",
+  "openalex_id": "W2307175966",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "karlström2002a",
+  "openalex_id": "W2002774465",
+  "match": "likely",
+  "match_p": 0.7,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "mcgarry2002a",
+  "openalex_id": "W4237076032",
+  "match": "likely",
+  "match_p": 0.82,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "ogc2002a",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "richardson2002a",
+  "openalex_id": "W1776384414",
+  "match": "exact",
+  "match_p": 0.99,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "simon2002a",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "balla2001a",
+  "openalex_id": "W1703191233",
+  "match": "doi",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "bianchi2001a",
+  "openalex_id": "W3150093070",
+  "match": "uncertain",
+  "match_p": 0.65,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "cattaneo2001a",
+  "openalex_id": "W2092259906",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "richardson2001a",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "trienekens2001a",
+  "openalex_id": "W1579838020",
+  "match": "doi",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "waina2001a",
+  "openalex_id": "W2113975340",
+  "match": "doi",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "boehm2000b",
+  "openalex_id": "W1537033052",
+  "match": "likely",
+  "match_p": 0.89,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "buglione2000a",
+  "openalex_id": "W2113801591",
+  "match": "exact",
+  "match_p": 0.99,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "butler2000a",
+  "openalex_id": "W2112314956",
+  "match": "exact",
+  "match_p": 0.96,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "debou2000a",
+  "openalex_id": "W1974864151",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "kautz2000a",
+  "openalex_id": "W2113981284",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "lainhart2000a",
+  "openalex_id": "W2175906590",
+  "match": "exact",
+  "match_p": 0.93,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "mintzberg2000a",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "murugappan2000a",
+  "openalex_id": "W2132499289",
+  "match": "doi",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "pitterman2000a",
+  "openalex_id": "W2035915315",
+  "match": "doi",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "solingen2000b",
+  "openalex_id": "W2148417561",
+  "match": "doi",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "becker1999a",
+  "openalex_id": "W2111916022",
+  "match": "doi",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "biró1999a",
+  "openalex_id": "W119857137",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "debou1999a",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "kautz1999a",
+  "openalex_id": "W2075108560",
+  "match": "doi",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "messnarz1999a",
+  "openalex_id": "W121613814",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "solingen1999a",
+  "openalex_id": "W3134208756",
+  "match": "exact",
+  "match_p": 0.94,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "sommerville1999a",
+  "openalex_id": "W2166998431",
+  "match": "doi",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "yamamura1999a",
+  "openalex_id": "W2010598648",
+  "match": "exact",
+  "match_p": 0.99,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "akao1998a",
+  "openalex_id": "W2184205443",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "akao1998b",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "hierholzer1998a",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "isoiec1998d",
+  "openalex_id": "W4235532526",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "latum1998a",
+  "openalex_id": "W2120826408",
+  "match": "doi",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "liu1998a",
+  "openalex_id": "W2094749286",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "mccoy1998a",
+  "openalex_id": "W2170682478",
+  "match": "likely",
+  "match_p": 0.88,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "mellis1998a",
+  "openalex_id": "W1519879321",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "pfeffer1998a",
+  "openalex_id": "W1998331777",
+  "match": "exact",
+  "match_p": 0.99,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "stelzer1998a",
+  "openalex_id": "W2093773131",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "zahran1998a",
+  "openalex_id": "W1593679036",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "becker1997b",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "krasner1997a",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "offen1997a",
+  "openalex_id": "W2010817797",
+  "match": "doi",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "putnam1997a",
+  "openalex_id": "W1996734356",
+  "match": "doi",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "reiblein1997a",
+  "openalex_id": "W1521237074",
+  "match": "exact",
+  "match_p": 0.99,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "richardson1997a",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "tierstein1997a",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "yamamura1997a",
+  "openalex_id": "W2463374037",
+  "match": "likely",
+  "match_p": 0.82,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "briand1996a",
+  "openalex_id": "W2138890446",
+  "match": "exact",
+  "match_p": 0.98,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "jones1996a",
+  "openalex_id": "W2096785991",
+  "match": "doi",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "kaplan1996a",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "mcfeeley1996a",
+  "openalex_id": "W107662885",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "park1996a",
+  "openalex_id": "W1647409919",
+  "match": "exact",
+  "match_p": 0.99,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "pulford1996a",
+  "openalex_id": "W1572454441",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "bandinelli1995a",
+  "openalex_id": "W2115087556",
+  "match": "doi",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "basili1995a",
+  "openalex_id": "W2036370514",
+  "match": "doi",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "brodman1995a",
+  "openalex_id": "W1556579085",
+  "match": "exact",
+  "match_p": 0.93,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "cohen1995a",
+  "openalex_id": "W3141197715",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "hinley1995a",
+  "openalex_id": "W2290983949",
+  "match": "exact",
+  "match_p": 0.95,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "paulk1995a",
+  "openalex_id": "W2252777",
+  "match": "uncertain",
+  "match_p": 0.69,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "paulk1995b",
+  "openalex_id": "W2169756524",
+  "match": "doi",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "peterson1995a",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "zultner1995a",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "basili1994a",
+  "openalex_id": "W1587715758",
+  "match": "exact",
+  "match_p": 0.99,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "basili1994b",
+  "openalex_id": "W4231171191",
+  "match": "uncertain",
+  "match_p": 0.61,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "basili1994c",
+  "openalex_id": "W1587715758",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "herbsleb1994a",
+  "openalex_id": "W82847325",
+  "match": "uncertain",
+  "match_p": 0.53,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "herbsleb1994b",
+  "openalex_id": "W82847325",
+  "match": "exact",
+  "match_p": 0.93,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "krasner1994a",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "kuvaja1994a",
+  "openalex_id": "W1495391046",
+  "match": "uncertain",
+  "match_p": 0.69,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "paulk1994a",
+  "openalex_id": "W2157584885",
+  "match": "exact",
+  "match_p": 0.97,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "vertage1994a",
+  "openalex_id": "W1982039521",
+  "match": "exact",
+  "match_p": 0.98,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "basili1993a",
+  "openalex_id": "W1504550119",
+  "match": "exact",
+  "match_p": 0.98,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "dion1993a",
+  "openalex_id": "W2072940098",
+  "match": "doi",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "paulk1993a",
+  "openalex_id": "W2252777",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "paulk1993b",
+  "openalex_id": "W2252777",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "paulk1993e",
+  "openalex_id": "W2003542868",
+  "match": "likely",
+  "match_p": 0.71,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "basili1992a",
+  "openalex_id": "W1494946506",
+  "match": "exact",
+  "match_p": 0.99,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "cox1992a",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "kaplan1992a",
+  "openalex_id": "W1596432671",
+  "match": "uncertain",
+  "match_p": 0.5,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "kaplan1992b",
+  "openalex_id": "W1596432671",
+  "match": "likely",
+  "match_p": 0.74,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "zultner1992a",
+  "openalex_id": "W3198124871",
+  "match": "uncertain",
+  "match_p": 0.53,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "zultner1992b",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "humphrey1991a",
+  "openalex_id": "W2039215032",
+  "match": "doi",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "akao1990c",
+  "openalex_id": "W1584549921",
+  "match": "exact",
+  "match_p": 0.99,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "basili1989a",
+  "openalex_id": "W1638475437",
+  "match": "likely",
+  "match_p": 0.75,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "humphrey1989a",
+  "openalex_id": "W2152458990",
+  "match": "exact",
+  "match_p": 0.96,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "david1988a",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "basili1984a",
+  "openalex_id": "W2049624350",
+  "match": "doi",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "basili1984b",
+  "openalex_id": "W2049624350",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR1",
+  "id": "shewhart1931a",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "diebold2018a",
+  "openalex_id": "W2804154309",
+  "match": "exact",
+  "match_p": 0.99,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "ochodek2018a",
+  "openalex_id": "W2801704542",
+  "match": "exact",
+  "match_p": 0.95,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "carew2017a",
+  "openalex_id": "W2743071945",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "gencer2017a",
+  "openalex_id": "W2737730477",
+  "match": "exact",
+  "match_p": 0.99,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "haines2017a",
+  "openalex_id": "W2770638055",
+  "match": "exact",
+  "match_p": 0.99,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "jovanovi2017a",
+  "openalex_id": "W2734385562",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "jovanovi2017b",
+  "openalex_id": "W2753573133",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "oomen2017a",
+  "openalex_id": "W2737301823",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "patel2017a",
+  "openalex_id": "W2770104113",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "perkusich2017b",
+  "openalex_id": "W2742771056",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "bass2016a",
+  "openalex_id": "W2296186987",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "batra2016a",
+  "openalex_id": "W2494836026",
+  "match": "exact",
+  "match_p": 0.98,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "eloranta2016a",
+  "openalex_id": "W2217846346",
+  "match": "exact",
+  "match_p": 0.98,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "fitriani2016a",
+  "openalex_id": "W2594327534",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "gregory2016a",
+  "openalex_id": "W2302129906",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "gupta2016a",
+  "openalex_id": "W2262077514",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "haaster2016a",
+  "openalex_id": "W2474139161",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "heck2016a",
+  "openalex_id": "W2284283326",
+  "match": "exact",
+  "match_p": 0.91,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "syversen2016a",
+  "openalex_id": "W2589850124",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "vlietland2016a",
+  "openalex_id": "W2212306969",
+  "match": "exact",
+  "match_p": 0.97,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "bass2015a",
+  "openalex_id": "W2101743714",
+  "match": "exact",
+  "match_p": 0.98,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "gregory2015a",
+  "openalex_id": "W2150980677",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "haaster2015a",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "heck2015a",
+  "openalex_id": "W2132123694",
+  "match": "doi",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "rindell2015a",
+  "openalex_id": "W2396262230",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "roslund2015a",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "stettina2015b",
+  "openalex_id": "W2588229823",
+  "match": "likely",
+  "match_p": 0.84,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "vlietland2015a",
+  "openalex_id": "W2088316292",
+  "match": "doi",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "vlietland2015b",
+  "openalex_id": "W2118843074",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "wale2015a",
+  "openalex_id": "W1993637522",
+  "match": "exact",
+  "match_p": 0.96,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "bass2014a",
+  "openalex_id": "W2014381630",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "cornelius2014a",
+  "openalex_id": "W2294237994",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "haaster2014a",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "igaki2014a",
+  "openalex_id": "W2050727665",
+  "match": "exact",
+  "match_p": 0.99,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "power2014a",
+  "openalex_id": "W3126435595",
+  "match": "doi",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "power2014b",
+  "openalex_id": "W3126435595",
+  "match": "doi",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "scheerer2014a",
+  "openalex_id": "W2061490330",
+  "match": "doi",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "vlietland2014a",
+  "openalex_id": "W2586970061",
+  "match": "doi",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "vlietland2014b",
+  "openalex_id": "W1537811633",
+  "match": "exact",
+  "match_p": 0.99,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "brown2013a",
+  "openalex_id": "W4236428153",
+  "match": "doi",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "davis2013a",
+  "openalex_id": "W2038228806",
+  "match": "doi",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "eloranta2013a",
+  "openalex_id": "W2043332237",
+  "match": "exact",
+  "match_p": 0.99,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "kruchten2013a",
+  "openalex_id": "W1556740091",
+  "match": "exact",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "larman2013a",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "ozkaya2013a",
+  "openalex_id": "W2553546461",
+  "match": "likely",
+  "match_p": 0.74,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "scrum2013a",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "waardenburg2013a",
+  "openalex_id": "W1964199947",
+  "match": "exact",
+  "match_p": 0.99,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "dorairaj2012a",
+  "openalex_id": "W151127126",
+  "match": "exact",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "kniberg2012a",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "olsson2012a",
+  "openalex_id": "W1978619075",
+  "match": "exact",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "paasivaara2012a",
+  "openalex_id": "W2009679992",
+  "match": "exact",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "rubin2012a",
+  "openalex_id": "W2473179583",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "saddington2012a",
+  "openalex_id": "W1966408898",
+  "match": "exact",
+  "match_p": 0.99,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "strode2012a",
+  "openalex_id": "W2055063347",
+  "match": "exact",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "versionone2012a",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "ferreira2011a",
+  "openalex_id": "W2112146382",
+  "match": "exact",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "hoda2011a",
+  "openalex_id": "W2058847904",
+  "match": "exact",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "jonker2011a",
+  "openalex_id": "W2213780817",
+  "match": "exact",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "mishra2011a",
+  "openalex_id": "W2089006943",
+  "match": "exact",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "rautiainen2011a",
+  "openalex_id": "W2123866550",
+  "match": "exact",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "schnitter2011a",
+  "openalex_id": "W2176219961",
+  "match": "exact",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "schwaber2011a",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "batra2010a",
+  "openalex_id": "W2134164249",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "coplien2010a",
+  "openalex_id": "W81744109",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "cp2010a",
+  "openalex_id": null,
+  "match": "web",
+  "match_p": null,
+  "source_url": "https://kilthub.cmu.edu/articles/report/CMMI_for_Development_Version_1_3/6572342/1?file=12057386"
+ },
+ {
+  "slr": "SLR2",
+  "id": "humble2010a",
+  "openalex_id": "W2267596186",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "oconnor2010a",
+  "openalex_id": "W2142706495",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "sutherland2010a",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "barton2009a",
+  "openalex_id": "W2115713907",
+  "match": "exact",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "cao2009a",
+  "openalex_id": "W2081692275",
+  "match": "exact",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "cohn2009a",
+  "openalex_id": "W1505962635",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "conboy2009a",
+  "openalex_id": "W2145207821",
+  "match": "exact",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "misra2009a",
+  "openalex_id": "W2037493585",
+  "match": "exact",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "petersen2009a",
+  "openalex_id": "W2004146661",
+  "match": "exact",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "port2009a",
+  "openalex_id": "W2092183296",
+  "match": "exact",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "talby2009a",
+  "openalex_id": "W2114326750",
+  "match": "exact",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "chow2008a",
+  "openalex_id": "W2001677911",
+  "match": "exact",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "dybå2008a",
+  "openalex_id": "W2168811232",
+  "match": "exact",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "easterbrook2008a",
+  "openalex_id": "W397180395",
+  "match": "exact",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "moe2008a",
+  "openalex_id": "W2135864964",
+  "match": "exact",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "pikkarainen2008a",
+  "openalex_id": "W2016391248",
+  "match": "exact",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "salo2008a",
+  "openalex_id": "W2006602523",
+  "match": "exact",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "sharp2008a",
+  "openalex_id": "W2087026538",
+  "match": "exact",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "coleman2007a",
+  "openalex_id": "W2104380696",
+  "match": "exact",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "leffingwell2007a",
+  "openalex_id": "W134752899",
+  "match": "exact",
+  "match_p": 0.97,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "mitra2007a",
+  "openalex_id": "W116091254",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "myers2007a",
+  "openalex_id": "W2086673082",
+  "match": "exact",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "sutherland2007a",
+  "openalex_id": "W2128849765",
+  "match": "exact",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "augustine2005a",
+  "openalex_id": "W2061804864",
+  "match": "exact",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "brown2005a",
+  "openalex_id": "W2155887462",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "grisham2005a",
+  "openalex_id": "W4245513003",
+  "match": "exact",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "nerur2005a",
+  "openalex_id": "W2046216252",
+  "match": "exact",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "sutherland2005a",
+  "openalex_id": "W2113513425",
+  "match": "exact",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "cockburn2004a",
+  "openalex_id": "W4243854833",
+  "match": "exact",
+  "match_p": 0.99,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "fraser2004a",
+  "openalex_id": "W2007610152",
+  "match": "likely",
+  "match_p": 0.87,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "lindvall2004a",
+  "openalex_id": "W2131748280",
+  "match": "exact",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "abrahamsson2003a",
+  "openalex_id": "W4236198799",
+  "match": "exact",
+  "match_p": 0.98,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "allan2003a",
+  "openalex_id": "W2182442227",
+  "match": "exact",
+  "match_p": 0.99,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "cockburn2002a",
+  "openalex_id": "W2143322095",
+  "match": "likely",
+  "match_p": 0.83,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "schwaber2002a",
+  "openalex_id": "W1602304209",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "beck2001a",
+  "openalex_id": "W1529465401",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "cockburn2001a",
+  "openalex_id": "W2118298147",
+  "match": "exact",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "sutherland2001a",
+  "openalex_id": "W3088669976",
+  "match": "exact",
+  "match_p": 0.98,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "mathieu2000a",
+  "openalex_id": "W2100922849",
+  "match": "exact",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "rising2000a",
+  "openalex_id": "W2167667501",
+  "match": "exact",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "parry1998a",
+  "openalex_id": "W2070393498",
+  "match": "exact",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "schwaber1995a",
+  "openalex_id": "W1752363179",
+  "match": "likely",
+  "match_p": 0.85,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "glaser1992a",
+  "openalex_id": "W1603882355",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "takeuchi1986a",
+  "openalex_id": "W1586436801",
+  "match": "likely",
+  "match_p": 0.81,
+  "source_url": null
+ },
+ {
+  "slr": "SLR2",
+  "id": "glaser1967a",
+  "openalex_id": "W2625659119",
+  "match": "likely",
+  "match_p": 0.71,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "cadavid2018a",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "ciancarini2018a",
+  "openalex_id": "W2998461292",
+  "match": "exact",
+  "match_p": 0.91,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "proen2018a",
+  "openalex_id": "W2800639362",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "oberhauser2017a",
+  "openalex_id": "W2620194816",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "roongsangjan2017a",
+  "openalex_id": "W2789372291",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "tarhan2017a",
+  "openalex_id": "W2623923894",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "grambow2016a",
+  "openalex_id": null,
+  "match": "web",
+  "match_p": null,
+  "source_url": "http://dbis.eprints.uni-ulm.de/id/eprint/1471/"
+ },
+ {
+  "slr": "SLR3",
+  "id": "kabaale2016a",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "mejia2016a",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "fitsilis2015a",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "hamri2015a",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "peld2015a",
+  "openalex_id": null,
+  "match": "web",
+  "match_p": null,
+  "source_url": "https://epublications.vu.lt/object/elaba:6079088/6079088.pdf"
+ },
+ {
+  "slr": "SLR3",
+  "id": "shia2015a",
+  "openalex_id": null,
+  "match": "web",
+  "match_p": null,
+  "source_url": "http://tede.mackenzie.br/jspui/handle/tede/1462"
+ },
+ {
+  "slr": "SLR3",
+  "id": "fitsilis2014a",
+  "openalex_id": null,
+  "match": "web",
+  "match_p": null,
+  "source_url": "https://www.researchgate.net/profile/Panos-Fitsilis/2"
+ },
+ {
+  "slr": "SLR3",
+  "id": "grambow2013a",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "lee2013b",
+  "openalex_id": "W84419585",
+  "match": "exact",
+  "match_p": 0.99,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "lee2013d",
+  "openalex_id": "W1977296552",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "milea2013a",
+  "openalex_id": "W2114942775",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "mora2013a",
+  "openalex_id": "W2095064728",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "aoussat2012a",
+  "openalex_id": "W2140756235",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "gazel2012a",
+  "openalex_id": "W1569558823",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "grambow2012a",
+  "openalex_id": "W54674225",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "iso2012a",
+  "openalex_id": "W4238100430",
+  "match": "exact",
+  "match_p": 0.99,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "kang2012a",
+  "openalex_id": "W2098577946",
+  "match": "exact",
+  "match_p": 0.99,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "lee2012a",
+  "openalex_id": "W2127895759",
+  "match": "exact",
+  "match_p": 0.99,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "milea2012a",
+  "openalex_id": "W2115806597",
+  "match": "uncertain",
+  "match_p": 0.66,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "pardo2012a",
+  "openalex_id": "W1965581978",
+  "match": "exact",
+  "match_p": 0.99,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "reichert2012a",
+  "openalex_id": "W2499406820",
+  "match": "exact",
+  "match_p": 0.99,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "soydan2012a",
+  "openalex_id": "W2115218422",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "wang2012b",
+  "openalex_id": "W2121625917",
+  "match": "exact",
+  "match_p": 0.99,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "chen2011b",
+  "openalex_id": "W2037924743",
+  "match": "exact",
+  "match_p": 0.99,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "grambow2011a",
+  "openalex_id": "W62968348",
+  "match": "exact",
+  "match_p": 0.95,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "grambow2011b",
+  "openalex_id": "W108775371",
+  "match": "exact",
+  "match_p": 0.98,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "grambow2011d",
+  "openalex_id": "W138270630",
+  "match": "likely",
+  "match_p": 0.79,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "grambow2011e",
+  "openalex_id": "W4053971",
+  "match": "exact",
+  "match_p": 0.99,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "iso2011a",
+  "openalex_id": "W4231698228",
+  "match": "exact",
+  "match_p": 0.99,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "kazemifard2011a",
+  "openalex_id": "W2050898263",
+  "match": "exact",
+  "match_p": 0.99,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "martoglia2011a",
+  "openalex_id": "W2394834543",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "scampi2011a",
+  "openalex_id": "W3143544474",
+  "match": "uncertain",
+  "match_p": 0.61,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "balaji2010a",
+  "openalex_id": "W2060338093",
+  "match": "exact",
+  "match_p": 0.99,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "cmmi2010a",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "cristani2010a",
+  "openalex_id": "W4230526436",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "hoock2010a",
+  "openalex_id": "W2037677626",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "japan2010a",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "lee2010a",
+  "openalex_id": "W4238782688",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "mora2010a",
+  "openalex_id": "W1605038328",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "moraa2010a",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "stolfa2010a",
+  "openalex_id": "W2096658296",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "wang2010a",
+  "openalex_id": "W2116700930",
+  "match": "likely",
+  "match_p": 0.7,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "wang2010b",
+  "openalex_id": "W2086546331",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "dadam2009a",
+  "openalex_id": "W2115043016",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "gazel2009a",
+  "openalex_id": "W1569558823",
+  "match": "likely",
+  "match_p": 0.72,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "lee2009a",
+  "openalex_id": "W2046795826",
+  "match": "exact",
+  "match_p": 0.97,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "andrade2008b",
+  "openalex_id": "W1503448872",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "colomo2008a",
+  "openalex_id": "W2131942727",
+  "match": "exact",
+  "match_p": 0.92,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "colomo2008b",
+  "openalex_id": "W1494327466",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "cristani2008a",
+  "openalex_id": "W1507262728",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "ferchichi2008a",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "iso2008a",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "lee2008a",
+  "openalex_id": "W2097724632",
+  "match": "likely",
+  "match_p": 0.89,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "lee2008c",
+  "openalex_id": "W2128045544",
+  "match": "exact",
+  "match_p": 0.99,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "nielsen2008a",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "omg2008a",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "rungratri2008a",
+  "openalex_id": "W1518596350",
+  "match": "exact",
+  "match_p": 0.98,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "ryu2008a",
+  "openalex_id": "W2141527994",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "sharifloo2008a",
+  "openalex_id": "W2162392443",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "sharifloo2008b",
+  "openalex_id": "W2162392443",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "wang2008b",
+  "openalex_id": "W2130668706",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "lee2007ab",
+  "openalex_id": "W2116533434",
+  "match": "exact",
+  "match_p": 0.94,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "lee2007c",
+  "openalex_id": "W2046795826",
+  "match": "exact",
+  "match_p": 0.99,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "lee2007d",
+  "openalex_id": "W2192787540",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "oberhauser2007a",
+  "openalex_id": "W204197458",
+  "match": "uncertain",
+  "match_p": 0.51,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "sirin2007a",
+  "openalex_id": "W2154829072",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "gandon2006a",
+  "openalex_id": "W1974775483",
+  "match": "exact",
+  "match_p": 0.92,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "hamdi2006a",
+  "openalex_id": "W2052487313",
+  "match": "likely",
+  "match_p": 0.88,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "han2006a",
+  "openalex_id": "W2025197328",
+  "match": "exact",
+  "match_p": 0.97,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "hsieh2006a",
+  "openalex_id": "W1968508349",
+  "match": "uncertain",
+  "match_p": 0.53,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "montoni2006b",
+  "openalex_id": "W1826175377",
+  "match": "exact",
+  "match_p": 0.97,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "pratt2006a",
+  "openalex_id": "W1998887245",
+  "match": "exact",
+  "match_p": 0.99,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "soydan2006a",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "huang2005a",
+  "openalex_id": "W2106866704",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "liao2005a",
+  "openalex_id": "W2604276222",
+  "match": "uncertain",
+  "match_p": 0.63,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "liao2005b",
+  "openalex_id": "W3207186276",
+  "match": "exact",
+  "match_p": 0.99,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "qu2005a",
+  "openalex_id": "W2604276222",
+  "match": "likely",
+  "match_p": 0.76,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "seyyedi2005a",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "bamford2004a",
+  "openalex_id": "W2226997616",
+  "match": "exact",
+  "match_p": 0.97,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "consortium2004a",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "mendes2004a",
+  "openalex_id": "W1899569911",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "w3c2004ab",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "w3c2004c",
+  "openalex_id": "W1577783107",
+  "match": "exact",
+  "match_p": 0.93,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "iso2003a",
+  "openalex_id": null,
+  "match": "none",
+  "match_p": null,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "conradi2002a",
+  "openalex_id": "W2056650879",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "lopez2001a",
+  "openalex_id": "W103812412",
+  "match": "likely",
+  "match_p": 0.87,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "chandrasekaran1999a",
+  "openalex_id": "W2103103282",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "humphrey1995a",
+  "openalex_id": "W2276626277",
+  "match": "exact",
+  "match_p": 0.99,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "basili1994a",
+  "openalex_id": "W1587715758",
+  "match": "exact",
+  "match_p": 1,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "feiler1993a",
+  "openalex_id": "W4230262481",
+  "match": "exact",
+  "match_p": 0.96,
+  "source_url": null
+ },
+ {
+  "slr": "SLR3",
+  "id": "paulk1993a",
+  "openalex_id": "W2252777",
+  "match": "likely",
+  "match_p": 0.89,
+  "source_url": null
+ }
+]
