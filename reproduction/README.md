@@ -22,7 +22,7 @@ SLR3_TarhanGiray2017: identical, 14742 lines
 
 ## How we know the JSON is right
 
-Think of it as a photocopy check. We ask snowballing, the tool Mourão himself used, to read his data and describe it line by line (**path A**). Then we take our JSON, rebuild snowballing's objects from it, and let the *same* describer produce the same kind of list (**path B**). If the JSON had dropped, added or altered anything, the two lists would differ. A standard tool (`diff`) compares them; an empty result means identical.
+Think of it as a photocopy check. We ask snowballing, the tool Mourão herself used, to read her data and describe it line by line (**path A**). Then we take our JSON, rebuild snowballing's objects from it, and let the *same* describer produce the same kind of list (**path B**). If the JSON had dropped, added or altered anything, the two lists would differ. A standard tool (`diff`) compares them; an empty result means identical.
 
 ```plantuml
 @startuml
@@ -76,8 +76,8 @@ Each file is a [NetworkX node-link](https://networkx.org/documentation/stable/re
 | Part | Meaning | Example |
 |---|---|---|
 | node `id` | Mourão's name for the paper | `kabaale2016a` |
-| node `class` | his decision: `WorkSnowball` = selected, `WorkUnrelated` = excluded | `WorkSnowball` |
-| node attributes | everything he recorded, unchanged | `seed_set: "1"`, `scopus2016: "1"`, `place: {...}` |
+| node `class` | her decision: `WorkSnowball` = selected, `WorkUnrelated` = excluded | `WorkSnowball` |
+| node attributes | everything she recorded, unchanged | `seed_set: "1"`, `scopus2016: "1"`, `place: {...}` |
 | node `work_files` | the year files that define the paper | `["work/y2016.py"]` |
 | edge `source` → `target` | `source` cites `target` | `cadavid2018a` → `gazel2012a` |
 | edge `_citations_file`, `pos` | which seed file recorded the citation, and where in it | `soydan2012a`, `0` |
