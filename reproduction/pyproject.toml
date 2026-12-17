@@ -1,0 +1,14 @@
+[project]
+name = "mourao-reproduction"
+version = "0.1.0"
+description = "Export the SLR data of Mourão et al. (2017) as NetworkX node-link JSON, verified with Pimentel's snowballing package"
+requires-python = ">=3.12"
+dependencies = [
+    "bibtexparser<2",
+    "networkx>=3.7",
+    "setuptools<81",
+    "snowballing",
+]
+
+[tool.uv.sources]
+snowballing = { git = "https://github.com/JoaoFelipe/snowballing", rev = "ed13bf36d91570dd1d36a09a6d3091b8e684f6a0" }

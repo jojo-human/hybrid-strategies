@@ -1,0 +1,11 @@
+# IntelliJ / PyCharm
+.idea/
+*.iml
+
+# Python
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Vergleichsdateien, erzeugt von reproduction/verify.sh
+reproduction/out/verify/
